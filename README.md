@@ -233,7 +233,7 @@ Specialized in backend engineering, frontend architecture, REST APIs, database o
 | Institution | Instituto Tecnológico de Oaxaca |
 | Specialization | Emerging Software Technologies |
 | Location | Oaxaca, Mexico |
-| Period | 2017 - 2022 |
+| Period | August 2017 - December 2022 |
 
 </details>
 
@@ -257,10 +257,8 @@ Specialized in backend engineering, frontend architecture, REST APIs, database o
 
 </div>
 
-<details>
-<summary><b>Contribution Calendar</b></summary>
+<div align="center">
 
-<p align="center">
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
@@ -276,15 +274,14 @@ Specialized in backend engineering, frontend architecture, REST APIs, database o
       alt="GitHub contribution calendar"
     />
   </picture>
-</p>
 
-<p align="center">
+  <br>
+
   <sub>
     <a href="https://github.com/JoseVale99?tab=overview">View contribution history</a>
   </sub>
-</p>
 
-</details>
+</div>
 
 ---
 
