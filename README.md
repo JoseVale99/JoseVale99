@@ -73,7 +73,89 @@ I specialize in building software with a strong focus on performance, security, 
 
 ---
 
-## Engineering Expertise
+## Technology Stack
+
+<table>
+  <tr>
+    <td width="180"><b>Languages</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=php,ts,js,java,html,css&theme=dark" alt="Programming languages" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Frontend</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=angular,vue,rxjs,tailwind,bootstrap,jquery&theme=dark" alt="Frontend technologies" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Backend</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=laravel,spring,hibernate,maven&theme=dark" alt="Backend technologies" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Databases</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=mysql,postgres&theme=dark" alt="Databases" />
+      <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logoColor=white" alt="SQL Server" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Infrastructure</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=docker,linux,nginx,vercel&theme=dark" alt="Infrastructure" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Development Tools</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=git,github,gitlab,vite&theme=dark" alt="Development tools" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Testing</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=jest,vitest&theme=dark" alt="Testing tools" />
+      <img src="https://img.shields.io/badge/PHPUnit-0D1117?style=for-the-badge&logo=php&logoColor=white" alt="PHPUnit" />
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><b>Additional Technologies & Practices</b></summary>
+
+<br>
+
+<div align="center">
+
+![REST API](https://img.shields.io/badge/REST_API-0D1117?style=flat-square)
+![OAuth2](https://img.shields.io/badge/OAuth2-0D1117?style=flat-square)
+![Laravel Passport](https://img.shields.io/badge/Laravel_Passport-0D1117?style=flat-square)
+![RBAC](https://img.shields.io/badge/RBAC-0D1117?style=flat-square)
+![Livewire](https://img.shields.io/badge/Livewire-0D1117?style=flat-square)
+![Eloquent ORM](https://img.shields.io/badge/Eloquent_ORM-0D1117?style=flat-square)
+![JPA](https://img.shields.io/badge/JPA-0D1117?style=flat-square)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-0D1117?style=flat-square)
+![PWA](https://img.shields.io/badge/PWA-0D1117?style=flat-square)
+![Scrum](https://img.shields.io/badge/Scrum-0D1117?style=flat-square)
+![Agile](https://img.shields.io/badge/Agile-0D1117?style=flat-square)
+![Code Review](https://img.shields.io/badge/Code_Review-0D1117?style=flat-square)
+![Software Architecture](https://img.shields.io/badge/Software_Architecture-0D1117?style=flat-square)
+![Automated Testing](https://img.shields.io/badge/Automated_Testing-0D1117?style=flat-square)
+
+</div>
+
+</details>
+
+---
+
+## Professional Profile
+
+<details>
+<summary><b>Engineering Expertise</b></summary>
+
+<br>
 
 <table>
   <tr>
@@ -150,81 +232,17 @@ I specialize in building software with a strong focus on performance, security, 
   </tr>
 </table>
 
----
+</details>
 
-## Technology Stack
+<details>
+<summary><b>Professional Experience</b></summary>
 
-<table>
-  <tr>
-    <td width="180"><b>Languages</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=php,ts,js,java,html,css&theme=dark" alt="Programming languages" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Frontend</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=angular,vue,rxjs,tailwind,bootstrap,jquery&theme=dark" alt="Frontend technologies" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Backend</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=laravel,spring,hibernate,maven&theme=dark" alt="Backend technologies" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Databases</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=mysql,postgres&theme=dark" alt="Databases" />
-      <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logoColor=white" alt="SQL Server" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Infrastructure</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=docker,linux,nginx,vercel&theme=dark" alt="Infrastructure" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Development Tools</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=git,github,gitlab,vite&theme=dark" alt="Development tools" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Testing</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=jest,vitest&theme=dark" alt="Testing tools" />
-      <img src="https://img.shields.io/badge/PHPUnit-0D1117?style=for-the-badge&logo=php&logoColor=white" alt="PHPUnit" />
-    </td>
-  </tr>
-</table>
+<br>
 
-### Additional Technologies & Practices
+<details>
+<summary><b>Unlimited Innovations | Full Stack Developer</b></summary>
 
-<div align="center">
-
-![REST API](https://img.shields.io/badge/REST_API-0D1117?style=flat-square)
-![OAuth2](https://img.shields.io/badge/OAuth2-0D1117?style=flat-square)
-![Laravel Passport](https://img.shields.io/badge/Laravel_Passport-0D1117?style=flat-square)
-![RBAC](https://img.shields.io/badge/RBAC-0D1117?style=flat-square)
-![Livewire](https://img.shields.io/badge/Livewire-0D1117?style=flat-square)
-![Eloquent ORM](https://img.shields.io/badge/Eloquent_ORM-0D1117?style=flat-square)
-![JPA](https://img.shields.io/badge/JPA-0D1117?style=flat-square)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-0D1117?style=flat-square)
-![PWA](https://img.shields.io/badge/PWA-0D1117?style=flat-square)
-![Scrum](https://img.shields.io/badge/Scrum-0D1117?style=flat-square)
-![Agile](https://img.shields.io/badge/Agile-0D1117?style=flat-square)
-![Code Review](https://img.shields.io/badge/Code_Review-0D1117?style=flat-square)
-![Software Architecture](https://img.shields.io/badge/Software_Architecture-0D1117?style=flat-square)
-![Automated Testing](https://img.shields.io/badge/Automated_Testing-0D1117?style=flat-square)
-
-</div>
-
----
-
-## Professional Experience
+<br>
 
 ### Full Stack Developer
 
@@ -251,7 +269,12 @@ Design and development of enterprise platforms for administrative, financial, lo
 ![Docker](https://img.shields.io/badge/Docker-0D1117?style=flat-square&logo=docker)
 ![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript)
 
----
+</details>
+
+<details>
+<summary><b>Soluciones Genus® | Senior Full Stack Developer & Frontend Team Lead</b></summary>
+
+<br>
 
 ### Senior Full Stack Developer & Frontend Team Lead
 
@@ -278,7 +301,12 @@ Technical leadership and development of enterprise and government software focus
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0D1117?style=flat-square&logo=postgresql)
 ![Docker](https://img.shields.io/badge/Docker-0D1117?style=flat-square&logo=docker)
 
----
+</details>
+
+<details>
+<summary><b>Visor US | Full Stack Developer</b></summary>
+
+<br>
 
 ### Full Stack Developer
 
@@ -304,9 +332,14 @@ Development and modernization of enterprise resource planning systems and govern
 ![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript)
 ![PHPUnit](https://img.shields.io/badge/PHPUnit-0D1117?style=flat-square&logo=php)
 
----
+</details>
 
-## Engineering Principles
+</details>
+
+<details>
+<summary><b>Engineering Principles</b></summary>
+
+<br>
 
 <table>
   <tr>
@@ -339,9 +372,14 @@ Development and modernization of enterprise resource planning systems and govern
   </tr>
 </table>
 
----
+</details>
 
-## Education
+<details>
+<summary><b>Education & Languages</b></summary>
+
+<br>
+
+### Education
 
 <table>
   <tr>
@@ -358,16 +396,23 @@ Development and modernization of enterprise resource planning systems and govern
   </tr>
 </table>
 
-## Languages
+### Languages
 
 | Language | Proficiency |
 | :--- | :--- |
 | Spanish | Native |
 | English | Intermediate (B2) |
 
+</details>
+
 ---
 
 ## GitHub Activity
+
+<details>
+<summary><b>GitHub Statistics</b></summary>
+
+<br>
 
 <div align="center">
 
@@ -383,15 +428,29 @@ Development and modernization of enterprise resource planning systems and govern
 
 </div>
 
+</details>
+
+<details>
+<summary><b>Contribution Graph</b></summary>
+
+<br>
+
 <div align="center">
 
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=JoseVale99&bg_color=0D1117&color=C9D1D9&line=00B140&point=FFFFFF&area=true&area_color=00B140&hide_border=true" alt="Contribution activity" />
 
 </div>
 
+</details>
+
 ---
 
 ## Contact
+
+<details>
+<summary><b>Professional Opportunities & Contact Information</b></summary>
+
+<br>
 
 I am open to professional opportunities, technical collaboration, and challenging software engineering roles.
 
@@ -402,6 +461,8 @@ I am open to professional opportunities, technical collaboration, and challengin
 | Portfolio | [jose-valentin-zarate.dev.ar](https://jose-valentin-zarate.dev.ar/) |
 | GitHub | [github.com/JoseVale99](https://github.com/JoseVale99) |
 | Location | Oaxaca, Mexico |
+
+</details>
 
 ---
 
