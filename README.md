@@ -1,221 +1,418 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&pause=1000&color=00B140&center=true&vCenter=true&width=650&height=70&lines=Full+Stack+Software+Engineer;Laravel+%2F+PHP+%7C+Angular+%2F+TypeScript;Building+critical+government+systems;Oaxaca,+Mexico;4%2B+years+%26+counting&pause=1200" alt="Typing SVG" />
+
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:00B140&height=160&section=header" width="100%" alt="Header" />
+
+  <h1>José Valentín Zárate Carreño</h1>
+
+  <h3>Full Stack Software Engineer</h3>
+
+  <p>
+    Enterprise Software · Backend Engineering · Frontend Architecture
+  </p>
+
+  <p>
+    Building reliable, scalable, and maintainable software.
+    <br>
+    Based in Oaxaca, Mexico.
+  </p>
+
+  <a href="https://www.linkedin.com/in/jose-valentin-zc/">
+    <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://jose-valentin-zarate.dev.ar/">
+    <img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="mailto:valezarate.9903@gmail.com">
+    <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/JoseVale99">
+    <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+
+  <br><br>
+
+  <img src="https://img.shields.io/badge/Available_for_opportunities-00B140?style=flat-square" alt="Available for opportunities" />
+  <img src="https://komarev.com/ghpvc/?username=JoseVale99&color=00B140&style=flat-square&label=Profile+views" alt="Profile views" />
+
 </div>
 
-<div align="center">
-  <img src="https://img.shields.io/badge/Status-OPEN%20TO%20WORK-00B140?style=for-the-badge&logo=vercel&logoColor=white" alt="Open to work" />
-  <img src="https://komarev.com/ghpvc/?username=JoseVale99&color=00B140&style=for-the-badge&label=Views" alt="Views" />
-  <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  <img src="https://img.shields.io/badge/Portafolio-00B140?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  <img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</div>
-
 ---
 
-## About Me
+## About
 
-Full Stack Software Engineer with **4+ years of experience** building enterprise web applications with **Laravel, PHP, Angular, TypeScript, SQL, and REST APIs**. Experience delivering systems from scratch, optimizing application and database performance, implementing authentication and authorization, automated testing, and production deployments.
+I am a Full Stack Software Engineer with over four years of professional experience designing, developing, and maintaining enterprise software and mission-critical government systems.
 
-Proven track record of up to **70% performance improvements**, leading **4-developer frontend teams**, and building enterprise and government systems used by **15+ municipalities**.
+My expertise spans backend engineering, frontend architecture, database optimization, API design, authentication, automated testing, and production infrastructure.
 
----
+I specialize in building software with a strong focus on performance, security, scalability, and long-term maintainability. My experience includes technical leadership, cross-functional collaboration, and the delivery of complex systems from initial architecture to production.
 
-## What I Build
-
-Specialist in **government and enterprise systems** where reliability, security, and performance are non-negotiable:
-
-- **Cadastral & municipal systems** — land registry, operations platforms, and citizen-facing services for 15+ municipalities
-- **REST APIs & backend services** — Laravel 12 / PHP 8.2, OAuth2 (Laravel Passport), RBAC (Spatie Permissions), Resend/AWS SES integrations
-- **Frontend at scale** — Angular 22, TypeScript, RxJS, Signals; PWA offline-first architectures
-- **Performance optimization** — query tuning, lazy loading, bundle analysis; up to **+60% frontend improvement** and **-70% SQL runtime**
-
----
-
-## Featured Projects
-
-<table align="center">
+<table>
   <tr>
-    <td align="center" width="50%">
-      <h3>DarkFlix</h3>
-      <p><b>Streaming Platform</b> — Netflix-style SPA powered by Angular 22 consuming a WordPress REST API as a headless backend. PWA offline-first with profiles, "Continue watching" and cinematic UI.</p>
-      <a href="https://darkflix.dpdns.org/">Live Demo</a> · <a href="https://github.com/JoseVale99/dark-flix">GitHub</a>
+    <td align="center" width="20%">
+      <h2>4+</h2>
+      <sub>Years of experience</sub>
     </td>
-    <td align="center" width="50%">
-      <h3>FutLibre</h3>
-      <p><b>Live Football PWA</b> — real-time scores, multi-source HD streams, lineups and stats for World Cup 2026 and top leagues. Powered by hls.js + ESPN API on Vercel.</p>
-      <a href="https://futlibre.qzz.io/">Live Demo</a> · <a href="https://github.com/JoseVale99/nexatv">GitHub</a>
+    <td align="center" width="20%">
+      <h2>15+</h2>
+      <sub>Municipalities served</sub>
     </td>
-  </tr>
-  <tr>
-    <td align="center" colspan="2">
-      <h3>Cartelera de Películas</h3>
-      <p><b>Streaming Catalog</b> — modern movie & series explorer with advanced search and responsive UI, built with Angular and The Movie Database API.</p>
-      <a href="https://angular-cartelera.vercel.app/">Live Demo</a> · <a href="https://github.com/JoseVale99/angular-cartelera">GitHub</a>
+    <td align="center" width="20%">
+      <h2>60%</h2>
+      <sub>Performance improvement</sub>
+    </td>
+    <td align="center" width="20%">
+      <h2>70%</h2>
+      <sub>SQL response time reduction</sub>
+    </td>
+    <td align="center" width="20%">
+      <h2>4</h2>
+      <sub>Developers led</sub>
     </td>
   </tr>
 </table>
 
 ---
 
-## Tech Stack
+## Engineering Expertise
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Backend Engineering</h3>
+      <ul>
+        <li>Enterprise application development</li>
+        <li>REST API design and implementation</li>
+        <li>Modular software architecture</li>
+        <li>OAuth2 authentication and authorization</li>
+        <li>Role-based access control</li>
+        <li>Third-party service integrations</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Frontend Engineering</h3>
+      <ul>
+        <li>Scalable Angular applications</li>
+        <li>Component-driven architecture</li>
+        <li>Reactive programming with RxJS</li>
+        <li>State management and Angular Signals</li>
+        <li>Progressive Web Applications</li>
+        <li>Responsive and accessible interfaces</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Database Engineering</h3>
+      <ul>
+        <li>Relational database design</li>
+        <li>SQL query optimization</li>
+        <li>Indexing and execution plan analysis</li>
+        <li>Data integrity and transactions</li>
+        <li>Enterprise database integrations</li>
+        <li>Reporting and analytical queries</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Infrastructure & Deployment</h3>
+      <ul>
+        <li>Docker containerization</li>
+        <li>Linux server environments</li>
+        <li>Nginx and Apache Tomcat</li>
+        <li>Continuous integration and delivery</li>
+        <li>Production deployments</li>
+        <li>Environment configuration</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Software Quality</h3>
+      <ul>
+        <li>Unit and integration testing</li>
+        <li>Automated validation</li>
+        <li>Code reviews and refactoring</li>
+        <li>Performance analysis</li>
+        <li>Maintainable codebases</li>
+        <li>Technical documentation</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Technical Leadership</h3>
+      <ul>
+        <li>Development team leadership</li>
+        <li>Technical mentoring</li>
+        <li>Architecture and design decisions</li>
+        <li>Engineering standards</li>
+        <li>Agile development practices</li>
+        <li>Cross-functional collaboration</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Technology Stack
+
+<table>
+  <tr>
+    <td width="180"><b>Languages</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=php,ts,js,java,html,css&theme=dark" alt="Programming languages" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Frontend</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=angular,vue,rxjs,tailwind,bootstrap,jquery&theme=dark" alt="Frontend technologies" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Backend</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=laravel,spring,hibernate,maven&theme=dark" alt="Backend technologies" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Databases</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=mysql,postgres&theme=dark" alt="Databases" />
+      <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logoColor=white" alt="SQL Server" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Infrastructure</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=docker,linux,nginx,vercel&theme=dark" alt="Infrastructure" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Development Tools</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=git,github,gitlab,vite&theme=dark" alt="Development tools" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Testing</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=jest,vitest&theme=dark" alt="Testing tools" />
+      <img src="https://img.shields.io/badge/PHPUnit-0D1117?style=for-the-badge&logo=php&logoColor=white" alt="PHPUnit" />
+    </td>
+  </tr>
+</table>
+
+### Additional Technologies & Practices
 
 <div align="center">
 
-**Frontend**
-![Angular](https://img.shields.io/badge/Angular-00B140?style=flat-square&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-000000?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=flat-square&logo=javascript&logoColor=white)
-![RxJS](https://img.shields.io/badge/RxJS-000000?style=flat-square&logo=rxjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-00B140?style=flat-square&logo=tailwindcss&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-000000?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-000000?style=flat-square&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-000000?style=flat-square&logo=bootstrap&logoColor=white)
-
-**Backend**
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-000000?style=flat-square&logo=php&logoColor=white)
-![Livewire](https://img.shields.io/badge/Livewire-000000?style=flat-square&logo=livewire&logoColor=white)
-![Spring](https://img.shields.io/badge/Spring-000000?style=flat-square&logo=spring&logoColor=white)
-![Java](https://img.shields.io/badge/Java-000000?style=flat-square&logo=openjdk&logoColor=white)
-
-**Database**
-![MySQL](https://img.shields.io/badge/MySQL-000000?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000000?style=flat-square&logo=postgresql&logoColor=white)
-
-**DevOps & Cloud**
-![Docker](https://img.shields.io/badge/Docker-000000?style=flat-square&logo=docker&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-000000?style=flat-square&logo=nginx&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-000000?style=flat-square&logo=linux&logoColor=white)
-
-**Testing**
-![Vitest](https://img.shields.io/badge/Vitest-000000?style=flat-square&logo=vitest&logoColor=white)
-![Jest](https://img.shields.io/badge/Jest-000000?style=flat-square&logo=jest&logoColor=white)
-![PHPUnit](https://img.shields.io/badge/PHPUnit-000000?style=flat-square&logo=php&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-0D1117?style=flat-square)
+![OAuth2](https://img.shields.io/badge/OAuth2-0D1117?style=flat-square)
+![Laravel Passport](https://img.shields.io/badge/Laravel_Passport-0D1117?style=flat-square)
+![RBAC](https://img.shields.io/badge/RBAC-0D1117?style=flat-square)
+![Livewire](https://img.shields.io/badge/Livewire-0D1117?style=flat-square)
+![Eloquent ORM](https://img.shields.io/badge/Eloquent_ORM-0D1117?style=flat-square)
+![JPA](https://img.shields.io/badge/JPA-0D1117?style=flat-square)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-0D1117?style=flat-square)
+![PWA](https://img.shields.io/badge/PWA-0D1117?style=flat-square)
+![Scrum](https://img.shields.io/badge/Scrum-0D1117?style=flat-square)
+![Agile](https://img.shields.io/badge/Agile-0D1117?style=flat-square)
+![Code Review](https://img.shields.io/badge/Code_Review-0D1117?style=flat-square)
+![Software Architecture](https://img.shields.io/badge/Software_Architecture-0D1117?style=flat-square)
+![Automated Testing](https://img.shields.io/badge/Automated_Testing-0D1117?style=flat-square)
 
 </div>
 
 ---
 
-## Experience
+## Professional Experience
 
-<details>
-<summary><b>Professional Journey — Click to expand</b></summary>
-<br>
+### Full Stack Developer
 
-**Full Stack Developer** — *Unlimited Innovations* · `Feb 2026 - Present`
-- Built the administrative and operational platform for **Unlimited Group** and **HJH** with **Laravel 12, PHP 8.2, MySQL, SQL Server, and Docker**
-- **OAuth2 with Laravel Passport** + synchronized sessions across devices + persistent ES/EN i18n per user
-- **RBAC with Spatie Permission** — permission-filtered menus, client & user catalogs, server-side pagination, audit trails
-- **Billing module** on HJH's SQL Server database: filters, statistics, bulk credits, Excel export, automatic packaging (crating) calculation with SLAM costs — in production since June 2026
-- **Executive dashboard** for HJH leadership: monthly collection metrics, exportable reports, automated weekly emails for pending invoices
-- **Resend integration** for invoice emails with per-client Bill To contacts and send history
-- **Freight module**: SLAM validation, freight-invoice linking, cost distribution by weight
-- **SOIA integration** for customs operations: bulk Excel import, automated email alerts on status changes
-- Production deployment with **forced HTTPS**, session sync, and emails on the corporate domain
+**Unlimited Innovations**
 
-**Senior Full Stack & Frontend Team Lead** — *Soluciones Genus®* · `Jun 2023 - Dec 2025`
-- Led and mentored a **4-developer frontend team**, establishing code standards and best practices
-- Developed and maintained **8+ cadastral management systems** based on Genus Server® SIG Catastral with **Angular, Spring Boot, and PostgreSQL**
-- **+60% performance improvement** through frontend and application optimization
-- **Automated testing with Jest** for Angular components and interface validation
-- Critical systems for domain transfer, tax reconciliation, and cadastral processes used by **15+ municipalities**
-- Scalable frontend architectures with **Angular, Vue.js, jQuery, Angular Material, and Tailwind CSS**
-- Production deployments with **Docker, Nginx, and Apache Tomcat** on Linux servers
+`February 2026 - Present`
 
-**Full Stack Developer** — *Visor US* · `Jun 2022 - May 2023`
-- Complete refactor of **legacy ERP systems** with Laravel, PHP, and MySQL — improved stability and maintainability
-- **SQL query optimization: -70% response times** in critical modules
-- **Unit testing with PHPUnit** and integration tests for Laravel APIs
-- **CMG System** (Government Monitoring Center): citizen reports for public services
-- **Civil Guard management system**: personnel, inventory, operational resources, patrol control, and assignments
-- **Advanced analytical dashboards** with statistical charts and real-time performance metrics
-- Integration of **Livewire, AdminLTE** and automated PDF report generation
+Design and development of enterprise platforms for administrative, financial, logistics, and operational processes.
 
-</details>
+- Development of enterprise applications using Laravel, PHP, MySQL, and SQL Server.
+- Implementation of OAuth2 authentication, synchronized sessions, and role-based access control.
+- Development of billing, freight, customs, and operational management modules.
+- Integration with enterprise databases and external services.
+- Implementation of executive dashboards, financial reports, and automated notifications.
+- Development of Excel and PDF reporting capabilities.
+- Production deployments, application security, and infrastructure configuration.
+
+**Technologies**
+
+![Laravel](https://img.shields.io/badge/Laravel-0D1117?style=flat-square&logo=laravel&logoColor=FF2D20)
+![PHP](https://img.shields.io/badge/PHP-0D1117?style=flat-square&logo=php)
+![MySQL](https://img.shields.io/badge/MySQL-0D1117?style=flat-square&logo=mysql)
+![SQL Server](https://img.shields.io/badge/SQL_Server-0D1117?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-0D1117?style=flat-square&logo=docker)
+![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript)
 
 ---
 
-<details>
-<summary><b>Skills — Click to expand</b></summary>
-<br>
+### Senior Full Stack Developer & Frontend Team Lead
 
-| Category | Technologies |
-|----------|-------------|
-| **Languages** | PHP, TypeScript, JavaScript, SQL, HTML5, CSS3 |
-| **Frontend** | Angular, Vue.js, jQuery, Angular Material, Tailwind CSS, Bootstrap, Livewire, Responsive Design |
-| **Backend** | Laravel 12, PHP 8.2, Spring Boot, REST APIs, Laravel Passport, OAuth2, Spatie Permission, Eloquent ORM |
-| **Databases** | SQL Server, PostgreSQL, MySQL, JPA, Hibernate, Database Design |
-| **Testing** | PHPUnit, Jest, Vitest, Unit Testing, Integration Testing, Automated Testing |
-| **DevOps** | Docker, Linux, Nginx, Apache Tomcat, CI/CD, Git, GitHub, GitLab, Vite, Maven |
-| **Practices** | Agile, Scrum, Code Review, Refactoring, Performance Optimization, Software Architecture, Team Leadership, Mentoring |
+**Soluciones Genus®**
 
-</details>
+`June 2023 - December 2025`
 
----
+Technical leadership and development of enterprise and government software focused on cadastral management and municipal operations.
 
-<details>
-<summary><b>Education — Click to expand</b></summary>
-<br>
+- Led and mentored a team of four frontend developers.
+- Developed and maintained more than eight cadastral management systems.
+- Established frontend architecture standards and engineering best practices.
+- Achieved up to 60% performance improvement through application optimization.
+- Implemented automated testing and interface validation.
+- Delivered critical software used by more than 15 municipalities.
+- Managed production deployments and application infrastructure.
 
-**Bachelor's in Computer Systems Engineering**
-*Instituto Tecnológico de Oaxaca (ITO)* · Oaxaca, México
-`Aug 2017 – Dec 2022`
+**Technologies**
 
-- **Specialization:** Emerging Software Technologies
-
-</details>
+![Angular](https://img.shields.io/badge/Angular-0D1117?style=flat-square&logo=angular&logoColor=DD0031)
+![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-0D1117?style=flat-square&logo=springboot)
+![Java](https://img.shields.io/badge/Java-0D1117?style=flat-square&logo=openjdk)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0D1117?style=flat-square&logo=postgresql)
+![Docker](https://img.shields.io/badge/Docker-0D1117?style=flat-square&logo=docker)
 
 ---
 
-<details>
-<summary><b>Languages — Click to expand</b></summary>
-<br>
+### Full Stack Developer
 
-| Language | Level |
-|----------|-------|
-| **Spanish** | Native |
-| **English** | Intermediate — B2 |
+**Visor US**
 
-</details>
+`June 2022 - May 2023`
+
+Development and modernization of enterprise resource planning systems and government management platforms.
+
+- Refactored legacy ERP systems to improve stability and maintainability.
+- Reduced SQL response times by up to 70% in critical application modules.
+- Implemented unit and integration testing for backend services.
+- Developed government monitoring and public service management systems.
+- Built analytical dashboards and operational reporting tools.
+- Automated document generation and administrative workflows.
+
+**Technologies**
+
+![Laravel](https://img.shields.io/badge/Laravel-0D1117?style=flat-square&logo=laravel&logoColor=FF2D20)
+![PHP](https://img.shields.io/badge/PHP-0D1117?style=flat-square&logo=php)
+![MySQL](https://img.shields.io/badge/MySQL-0D1117?style=flat-square&logo=mysql)
+![Livewire](https://img.shields.io/badge/Livewire-0D1117?style=flat-square&logo=livewire)
+![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript)
+![PHPUnit](https://img.shields.io/badge/PHPUnit-0D1117?style=flat-square&logo=php)
+
+---
+
+## Engineering Principles
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Architecture & Maintainability</h3>
+      <p>
+        Design modular, understandable, and extensible systems that support long-term development without unnecessary complexity.
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Performance & Scalability</h3>
+      <p>
+        Optimize application behavior, database access, and resource consumption through measurable improvements.
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Security & Reliability</h3>
+      <p>
+        Treat authentication, authorization, data integrity, and operational reliability as fundamental engineering requirements.
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Quality & Collaboration</h3>
+      <p>
+        Promote automated testing, code reviews, technical documentation, and shared engineering standards.
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Education
+
+<table>
+  <tr>
+    <td>
+      <h3>Bachelor's Degree in Computer Systems Engineering</h3>
+      <b>Instituto Tecnológico de Oaxaca</b>
+      <br><br>
+      Specialization in Emerging Software Technologies
+      <br>
+      Oaxaca, Mexico
+      <br><br>
+      <code>2017 - 2022</code>
+    </td>
+  </tr>
+</table>
+
+## Languages
+
+| Language | Proficiency |
+| :--- | :--- |
+| Spanish | Native |
+| English | Intermediate (B2) |
+
+---
+
+## GitHub Activity
+
+<div align="center">
+
+  <img width="49%" src="https://github-readme-stats-rho.vercel.app/api?username=JoseVale99&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00B140&text_color=C9D1D9&icon_color=00B140&rank_icon=percentile" alt="GitHub statistics" />
+
+  <img width="49%" src="https://streak-stats.demolab.com/?user=JoseVale99&hide_border=true&background=0D1117&ring=00B140&fire=00B140&currStreakLabel=00B140&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E" alt="GitHub streak" />
+
+</div>
+
+<div align="center">
+
+  <img width="60%" src="https://github-readme-stats-rho.vercel.app/api/top-langs/?username=JoseVale99&layout=compact&hide_border=true&bg_color=0D1117&title_color=00B140&text_color=C9D1D9" alt="Most used languages" />
+
+</div>
+
+<div align="center">
+
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=JoseVale99&bg_color=0D1117&color=C9D1D9&line=00B140&point=FFFFFF&area=true&area_color=00B140&hide_border=true" alt="Contribution activity" />
+
+</div>
 
 ---
 
 ## Contact
 
-<div align="center">
-  <img src="https://img.shields.io/badge/LinkedIn-000000?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  <img src="https://img.shields.io/badge/Portfolio-00B140?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" />
-  <img src="https://img.shields.io/badge/Email-000000?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-  <img src="https://img.shields.io/badge/GitHub-000000?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-</div>
+I am open to professional opportunities, technical collaboration, and challenging software engineering roles.
 
-<div align="center">
-
-| **Email** | [valezarate.9903@gmail.com](mailto:valezarate.9903@gmail.com) |
-| **LinkedIn** | [jose-valentin-zc](https://www.linkedin.com/in/jose-valentin-zc/) |
-| **Portfolio** | [jose-valentin-zarate.dev.ar](https://jose-valentin-zarate.dev.ar/) |
-| **GitHub** | [JoseVale99](https://github.com/JoseVale99) |
-
-</div>
+| Platform | Contact |
+| :--- | :--- |
+| Email | [valezarate.9903@gmail.com](mailto:valezarate.9903@gmail.com) |
+| LinkedIn | [linkedin.com/in/jose-valentin-zc](https://www.linkedin.com/in/jose-valentin-zc/) |
+| Portfolio | [jose-valentin-zarate.dev.ar](https://jose-valentin-zarate.dev.ar/) |
+| GitHub | [github.com/JoseVale99](https://github.com/JoseVale99) |
+| Location | Oaxaca, Mexico |
 
 ---
 
-## GitHub Stats
-
 <div align="center">
-  <img src="https://github-readme-stats-rho.vercel.app/api?username=JoseVale99&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=percentile&border=true" alt="GitHub Stats" />
-  <img src="https://streak-stats.demolab.com/?user=JoseVale99&theme=tokyonight&hide_border=true&border=true" alt="GitHub Streak" />
-  <img src="https://github-readme-stats-rho.vercel.app/api/top-langs/?username=JoseVale99&theme=tokyonight&hide_border=true&layout=compact&border=true" alt="Top Languages" />
+
+  <b>Engineering reliable software with purpose.</b>
+
+  <br><br>
+
+  <sub>Architecture · Performance · Security · Quality</sub>
+
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:00B140&height=100&section=footer" width="100%" alt="Footer" />
+
 </div>
-
----
-
-## Contribution Graph
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=JoseVale99&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
-</div>
-
----
