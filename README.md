@@ -259,7 +259,15 @@ Specialized in backend engineering, frontend architecture, REST APIs, database o
 <summary><b>Contribution Graph</b></summary>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=JoseVale99&bg_color=transparent&color=8B949E&line=00B140&point=00B140&area=true&area_color=00B140&hide_border=true&height=200" alt="Contribution activity" />
+  <a href="https://github.com/JoseVale99">
+    <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=JoseVale99&bg_color=0D1117&color=C9D1D9&line=00B140&point=00B140&area=true&area_color=00B140&hide_border=true&hide_title=true&height=250" alt="Contribution Graph" />
+  </a>
+</p>
+
+<p align="center">
+  <sub>
+    <a href="https://github.com/JoseVale99?tab=overview">View contribution history on GitHub</a>
+  </sub>
 </p>
 
 </details>
