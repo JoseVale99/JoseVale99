@@ -186,7 +186,7 @@ Specialized in backend engineering, frontend architecture, REST APIs, database o
 <p>
   <img height="24" src="https://skillicons.dev/icons?i=laravel,php,mysql,js&theme=dark" alt="Technologies" />
   <img height="18" src="https://img.shields.io/badge/Livewire-21262D?style=flat-square" alt="Livewire" />
-  <img height="18" src="https://img.shields.io/badge/PHPUnit-21262D?style=flat-square" alt="PHPUnit" />
+  <img height="18" src="https://img.shields.io/badge/PHPUnit-21262D?style=flat-square&logo=php&logoColor=white" alt="PHPUnit" />
 </p>
 
 </details>
@@ -233,7 +233,7 @@ Specialized in backend engineering, frontend architecture, REST APIs, database o
 | Institution | Instituto Tecnológico de Oaxaca |
 | Specialization | Emerging Software Technologies |
 | Location | Oaxaca, Mexico |
-| Period | August 2017 - December 2022 |
+| Period | 2017 - 2022 |
 
 </details>
 
@@ -249,24 +249,38 @@ Specialized in backend engineering, frontend architecture, REST APIs, database o
 
 ## GitHub Activity
 
-<p align="center">
+<div align="center">
+
   <img width="35%" src="https://github-readme-stats-rho.vercel.app/api?username=JoseVale99&show_icons=true&hide_border=true&bg_color=00000000&title_color=00B140&text_color=8B949E&icon_color=00B140&rank_icon=percentile&hide_title=true" alt="GitHub statistics" />
   <img width="35%" src="https://streak-stats.demolab.com/?user=JoseVale99&hide_border=true&background=00000000&ring=00B140&fire=00B140&currStreakLabel=00B140&sideLabels=8B949E&currStreakNum=8B949E&sideNums=8B949E&dates=8B949E" alt="GitHub streak" />
   <img width="28%" src="https://github-readme-stats-rho.vercel.app/api/top-langs/?username=JoseVale99&layout=compact&hide_border=true&bg_color=00000000&title_color=00B140&text_color=8B949E&langs_count=6&card_width=280&hide_title=true" alt="Most used languages" />
-</p>
+
+</div>
 
 <details>
-<summary><b>Contribution Graph</b></summary>
+<summary><b>Contribution Calendar</b></summary>
 
 <p align="center">
-  <a href="https://github.com/JoseVale99">
-    <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=JoseVale99&bg_color=0D1117&color=C9D1D9&line=00B140&point=00B140&area=true&area_color=00B140&hide_border=true&hide_title=true&height=250" alt="Contribution Graph" />
-  </a>
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://gh-heat.anishroy.com/api/JoseVale99/svg?theme=green&darkMode=true&transparent=true&colors=161B22,0E4429,006D32,26A641,39D353"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://gh-heat.anishroy.com/api/JoseVale99/svg?theme=green&darkMode=false&transparent=true&colors=EBEDF0,9BE9A8,40C463,30A14E,216E39"
+    />
+    <img
+      width="95%"
+      src="https://gh-heat.anishroy.com/api/JoseVale99/svg?theme=green&darkMode=true&transparent=true"
+      alt="GitHub contribution calendar"
+    />
+  </picture>
 </p>
 
 <p align="center">
   <sub>
-    <a href="https://github.com/JoseVale99?tab=overview">View contribution history on GitHub</a>
+    <a href="https://github.com/JoseVale99?tab=overview">View contribution history</a>
   </sub>
 </p>
 
@@ -286,7 +300,9 @@ Specialized in backend engineering, frontend architecture, REST APIs, database o
     <a href="mailto:valezarate.9903@gmail.com">Email</a>
   </sub>
 
-  <br>
+  <br><br>
+
+  <sub>Architecture · Performance · Security · Quality</sub>
 
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:00B140&height=60&section=footer" width="100%" alt="Footer" />
 
